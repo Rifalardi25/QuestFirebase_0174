@@ -57,6 +57,7 @@ dependencies {
     implementation(libs.firebase.firestore)
     implementation(libs.firebase.analytics)
     implementation(libs.corountine.play.services)
-
+    // Navigasi
+    implementation(libs.navigation.compose)
 
 }
