@@ -6,7 +6,7 @@ junitVersion = "1.3.0"
 espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.11.1"
 activityCompose = "1.13.0"
-kotlin = "2.2.10"
+kotlin = "2.5.0"
 composeBom = "2026.02.01"
 # Firebase
 firebase-bom = "35.3.0"
@@ -30,7 +30,7 @@ androidx-compose-material3 = { group = "androidx.compose.material3", name = "mat
 
 lifecycle-viewmodel-compose = { module = "androidx.lifecycle:lifecycle-viewmodel-compose", version = "2.11.1"}
 lifecycle-runtime-compose = { module = "androidx.lifecycle:lifecycle-runtime-compose", version = "2.11.1"}
-navigation-compose = { module = "androidx.navigation:navigation-compose-compose", version = "2.10.2"}
+navigation-compose = { module = "androidx.navigation:navigation-compose", version = "2.10.2"}
 # Firebase
 firebase-bom = { module = "com.google.firebase:firebase-bom", version.ref = "firebase-bom" }
 firebase-firestore = { module = "com.google.firebase:firebase-firestore" }
