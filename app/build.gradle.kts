@@ -59,5 +59,8 @@ dependencies {
     implementation(libs.corountine.play.services)
     // Navigasi
     implementation(libs.navigation.compose)
+    // Viewmodel
+    implementation(libs.lifecycle.viewmodel.compose)
+    implementation(libs.lifecycle.runtime.compose)
 
 }
