@@ -12,3 +12,19 @@
 ---
 ### Hasil Input Data Di Firebase
 <img width="1835" height="1120" alt="image" src="https://github.com/user-attachments/assets/b0e511e5-70af-4bef-a80e-51a19101e890" />
+
+---
+### Halaman Edit Siswa
+<img width="400" alt="Screenshot_20261225_180628" src="https://github.com/user-attachments/assets/6caadb25-f851-4a81-bd4b-14d5ee53aec5" />
+
+---
+### Halaman Detail Siswa
+<img width="400" alt="Screenshot_20261225_180708" src="https://github.com/user-attachments/assets/09310fe7-a9c3-4149-87e0-bedb8844d5f3" />
+
+---
+### Hasil Akhir
+<img width="400" alt="Screenshot_20261225_180719" src="https://github.com/user-attachments/assets/95bc72f7-cd66-484a-afb6-158df9059f8f" />
+
+---
+### Hasil Akhir Di Firebase
+<img width="1842" height="1125" alt="image" src="https://github.com/user-attachments/assets/348745e7-032a-4070-be87-1e58e8b765a4" />
